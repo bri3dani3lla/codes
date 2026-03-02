@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.ceo-content h2 {
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+.atelier-inspiration {
+  height: 85vh;
+  background-image: url("../images/tandt-co.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin: 120px 0;
+}
+.inspiration-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 30, 20, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+}
+
+/* BODY (GLOBAL FOR ALL PAGES) */
+body {
+  font-family: "Georgia", serif;
+  background:
+    linear-gradient(rgba(10, 30, 20, 0.85), rgba(10, 30, 20, 0.85)),
+    url("../images/download (68).jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f5f1e8;
+  padding: 40px;
+}
+.signature-quote {
+  margin-top: 50px;
+  text-align: center;
+  font-style: italic;
+  color: #d4af37;
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+  font-size: 20px;
+  letter-spacing: 1px;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+}
+.custom-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.custom-gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.custom-gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+.custom-gallery img {
+  /* existing styles */
+  box-shadow: 0 0 0 3px #ffd700; /* gold border via shadow */
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 42px;
+  letter-spacing: 4px;
+  color: #d4af37;
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+/* NAVIGATION */
+nav {
+  margin-bottom: 60px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f5f1e8;
+  font-size: 14px;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+/* MAIN SECTION WRAPPER */
+section {
+  max-width: 900px;
+  margin: auto;
+  margin-bottom: 100px;
+  line-height: 1.8;
+}
+
+/* MAIN PAGE TITLES */
+h2 {
+  text-align: center;
+  letter-spacing: 4px;
+  margin-bottom: 60px;
+  color: #d4af37;
+}
+
+/* SUB HEADINGS */
+h3 {
+  color: #ee4040;
+  margin-top: 40px;
+}
+
+h4 {
+  color: #ee4040;
+  margin-top: 25px;
+}
+
+/* DETAILS (Careers Page) */
+details {
+  margin-bottom: 20px;
+  padding: 15px 20px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #d4af37;
+}
+/* CINEMATIC SECTIONS */
+.project {
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 120px;
+  border: none;
+  background: none;
+}
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.gallery-container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.gallery-container :hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+.gallery-container img {
+  /* existing styles */
+  box-shadow: 0 0 0 3px #ffd700; /* gold border via shadow */
+}
+
+/* FORM (Careers Page) */
+form {
+  margin-top: 40px;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+form div {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input,
+select,
+textarea {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  background-color: #1f5037;
+  color: #f5f1e8;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1px solid #d4af37;
+}
+
+/* BUTTON */
+button {
+  padding: 12px;
+  background-color: #d4af37;
+  color: #0a1e14;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #c19b2e;
+}
+
+button:active {
+  background-color: #8e3b46;
+  color: white;
+  transform: scale(0.98);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin: 20px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+  font-size: 13px;
+}
